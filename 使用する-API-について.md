@@ -1,8 +1,8 @@
-## 提供元
+## API提供元
 
 Google Inc,
 
-## 接続先URL
+## APIのURL
 https://news.google.com/news
 
 ## パラメータ送信方式
