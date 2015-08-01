@@ -9,12 +9,12 @@ https://news.google.com/news
 GET
 
 ## パラメータの詳細
-* ned     ニュース発信国
-* ie      文字コード
-* q       検索キーワード
-* output  RSS出力形式 (atom : ATOM形式 / rss : RSS2.0形式)
-* num     出力件数
-* hl      ニュース言語
+* ned     : ニュース発信国
+* ie      : 文字コード
+* q       : 検索キーワード
+* output  : RSS出力形式 (atom : ATOM形式 / rss : RSS2.0形式)
+* num     : 出力件数
+* hl      : ニュース言語
 
 ## ライセンス
 Google News API のライセンスは Google 社に帰属します。
